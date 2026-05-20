@@ -1,4 +1,4 @@
-package com.pdm0126.lab4.ui.screens
+package com.pdm0126.lab4.ui.screens.taskscreen
 
 import androidx.lifecycle.ViewModel
 import com.pdm0126.lab4.data.model.Task

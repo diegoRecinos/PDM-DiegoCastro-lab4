@@ -5,13 +5,12 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
 
-import com.pdm0126.lab4.ui.screens.Screen1
-import com.pdm0126.lab4.ui.screens.TaskScreen
+import com.pdm0126.lab4.ui.screens.screen1.Screen1
+import com.pdm0126.lab4.ui.screens.taskscreen.TaskScreen
 
 
 @Composable
